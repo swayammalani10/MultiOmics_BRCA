@@ -1,0 +1,14 @@
+data/raw/
+data/processed/
+results/clustering/
+*.rds
+*.tar.gz
+*.gz
+logs/
+.RDataTmp
+.Rhistory
+.RData
+MANIFEST.txt
+scripts/run.sh
+scripts/01_download_data.R
+scripts/02_prepare_only.R
